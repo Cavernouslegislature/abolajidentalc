@@ -1,0 +1,239 @@
+.heading-one {
+    color:#6cd89f;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.sub-heading-one{
+    font-weight: bold;
+}
+.img-fluid {
+    border-radius: 10px;
+}
+
+.lead{
+    color: #12418d;
+    width: 350px;
+}
+
+.first-page{
+    background-color: #f9f7f0;
+}
+
+.see-services-btn {
+    padding: 15px 30px 15px 30px;
+    border: none;
+    border-radius: 30px;
+    background-color: #6cd89f ;
+    color: white;
+    font-size: small;
+    font-weight: bold;
+}
+
+@media (min-width: 62em) {
+    .awards-and-recognition-container {
+        margin-top: px;
+        margin-left: 100px;
+        width: 450px;
+    }
+}
+@media (min-width: 62em) {
+    .featurette-heading {
+        margin-top: 7rem;
+    }
+}
+
+.about-my-practice{
+    background-color: #12418d;
+}
+
+.about-my-practice-heading{
+    color: #6cd89f;
+}
+
+.about-my-practice-body{
+    color: #ffff;
+}
+
+.awards-and-recognition-container{
+    background-color: #ffff;
+    border-radius: 10px;
+}
+
+.awards-and-recognition{
+    color: #6cd89f;
+}
+
+.awards-and-recognition-body{
+    color: #12418d;
+}
+
+.dental-services-img {
+    border-radius: 10px;
+}
+
+@media (min-width: 62em) {
+    .featurrete-body {
+        font-size: 16px;
+        width: 450px;
+    }
+    .featurrete {
+        margin-top: 20px;
+        margin-left: 100px;
+    }
+}
+
+.featurrete-heading{
+    color: #6cd89f;
+    font-weight: bold;
+}
+
+.major-restorative-care {
+    background-color: #97dded;
+}
+
+.major-restorative-care-heading, .major-restorative-care-body {
+    color: #12418d;
+}
+
+@media (min-width: 62em) {
+   .major-restorative-care-body {
+    width: 300px;
+    text-align: left;
+}
+    .major-restorative-care{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        justify-content: center;
+        align-items: center;
+    }
+    .major-restorative-care-heading{
+    width: 300px ;
+    text-align: left;
+    }
+}
+
+.major-restorative-care-button{
+   background-color: #fff;
+   border: none;
+   border-radius: 20px;
+   font-size: 11px;
+   color: #12418d;
+}
+
+.preventive-care {
+    background-color: #12418d;
+}
+
+.preventive-care-heading, .preventive-care-body {
+    color: #fff;
+}
+
+@media (min-width: 62em) {
+   .preventive-care-body {
+    width: 300px;
+    text-align: left;
+}
+    .preventive-care{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        justify-content: center;
+        align-items: center;
+    }
+    .preventive-care-heading{
+    width: 300px ;
+    text-align: left;
+    }
+}
+
+.preventive-care-button{
+   background-color: #6cd89f;
+   border: none;
+   border-radius: 20px;
+   font-size: 11px;
+   color: #fff;
+}
+
+.column-two-img-container{
+    overflow: hidden;
+}
+.column-two-img{
+    width: 120%;
+    height: 100%;
+    margin-left: -12px;
+    padding: 0;
+}
+
+.preventive-care-image{
+    width: 120%;
+    height: 100%;
+    margin-left: -12px;
+}
+
+.customer-feedback{
+    background-color: #fff;
+}
+
+.card{
+    background-color: #6cd89f;
+    color: #12418d;
+}
+
+.customer-feedback{
+    color: #12418d;
+}
+.customer-feedback-heading{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.footer {
+    background-color: #12418d;
+}
+
+.company-logo {
+    width: 150px;
+    height: auto;
+}
+
+.footer-headers{
+    color: #6cd89f;
+}
+
+.footer-text {
+    color: #fff;
+}
+
+.bi {
+    color: #6cd89f;
+}
+
+@media only screen and (max-width: 30em){
+    .dental-services-img{
+        width: 100%;
+        height: auto;
+    }
+    .major-restorative-care{
+        width: 100%;
+        padding: 2em;
+        text-align: justify;
+        
+    }
+    .preventive-care{
+        width: 100%;
+        padding: 2em;
+        text-align: justify;
+    }
+    .main-clinic{
+        width: 100%;
+    }
+    .footer-headers{
+        height: 0.1em;
+    }
+    .clinic-hours{
+        width: 100%;
+    }
+}
